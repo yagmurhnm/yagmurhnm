@@ -8,16 +8,17 @@
 ### 🌿 about me
 
 frontend developer · ui/ux focused  
-creative coder who loves **calm interfaces** and **soft tech**
+creative coder who enjoys **calm interfaces**  
+and **human-centered digital products**
 
-i enjoy turning complex ideas  
-into simple, human-centered experiences.
+i like turning complex ideas  
+into simple, thoughtful experiences.
 
 ---
 
 ### 🌱 currently
 - learning **react & next.js**
-- improving **ui/ux fundamentals**
+- deepening **ui/ux fundamentals**
 - exploring **image processing**
 
 ---
@@ -30,6 +31,29 @@ into simple, human-centered experiences.
 ### ☁️ side projects
 - **SafeNest** — disaster preparedness app  
 - **mifficodes** — soft tech & digital journal  
+
+---
+
+### 🎭 a short note about my journey
+
+before focusing on frontend & ui/ux,  
+i spent time exploring different paths:
+
+- image processing & computer vision  
+- vr & interactive experiences  
+- gamification & behavioral design  
+- data-driven and academic projects  
+
+i don’t see this as indecision —  
+but as **curiosity**.
+
+trying many things helped me understand  
+*how people interact with systems,*  
+*how interfaces shape behavior,*  
+and *why good design feels invisible.*
+
+i’m still exploring,  
+and i’m okay with not arriving too quickly.
 
 ---
 
