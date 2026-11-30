@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="linkedin.com/in/yagmur-betul-t-90a4651a4"><img src="cards/tile_linkedin.svg" width="32.5%" alt="LinkedIn — Yağmur Betül Tuğcu" /></a>
+  <a href="[linkedin.com/in/yagmur-betul-t-90a4651a4](https://www.linkedin.com/in/yagmur-betul-t-90a4651a4/)"><img src="cards/tile_linkedin.svg" width="32.5%" alt="LinkedIn — Yağmur Betül Tuğcu" /></a>
   <a href="https://orcid.org/0009-0009-9299-2687"><img src="cards/tile_orcid.svg" width="32.5%" alt="ORCID — 0009-0009-9299-2687" /></a>
   <a href="https://github.com/yagmurhnm?tab=repositories"><img src="cards/tile_repos.svg" width="32.5%" alt="Repositories — 16 Public Projects" /></a>
 </p>
