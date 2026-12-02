@@ -145,7 +145,7 @@
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#FF64DA"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">LONGEST STREAK</text>
       <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">7 days</text>
-      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">Current: 2d · Jun 26–Jul 2</text>
+      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">Current: 0d · Jun 26–Jul 2</text>
     </g>
   </g>
   <g transform="translate(231, 74)">
@@ -153,8 +153,8 @@
       <rect x="0" y="0" width="183" height="64" rx="12" fill="#2A1B42" stroke="#422D66" stroke-width="1"/>
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#A960FF"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">ACTIVE DAYS</text>
-      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">72 / 366</text>
-      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.7% · 4.3/active day</text>
+      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">72 / 368</text>
+      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.6% · 4.3/active day</text>
     </g>
   </g>
   <g transform="translate(426, 74)">
@@ -187,113 +187,113 @@
 
   <g transform="translate(68.2, 286.0)">
     <g class="anim-grow-y" style="animation-delay:1.17s;animation-duration:0.58s;">
-      <rect x="0" y="-14.0" width="34" height="14.0" rx="6" fill="url(#bar-normal)"/>
-    </g>
-  </g>
-  <g class="anim-fade" style="animation-delay:1.41s;">
-    <text x="85.2" y="265.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">7</text>
-  </g>
-  <text x="85.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Dec</text>
-  <g transform="translate(130.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.21s;animation-duration:0.58s;">
       <rect x="0" y="-50.0" width="34" height="50.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.45s;">
-    <text x="147.8" y="229.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">25</text>
+  <g class="anim-fade" style="animation-delay:1.41s;">
+    <text x="85.2" y="229.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">25</text>
   </g>
-  <text x="147.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jan</text>
-  <g transform="translate(193.2, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.26s;animation-duration:0.58s;">
+  <text x="85.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jan</text>
+  <g transform="translate(130.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.21s;animation-duration:0.58s;">
       <rect x="0" y="-80.0" width="34" height="80.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.50s;">
-    <text x="210.2" y="199.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">40</text>
+  <g class="anim-fade" style="animation-delay:1.45s;">
+    <text x="147.8" y="199.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">40</text>
   </g>
-  <text x="210.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Feb</text>
-  <g transform="translate(255.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.30s;animation-duration:0.58s;">
+  <text x="147.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Feb</text>
+  <g transform="translate(193.2, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.26s;animation-duration:0.58s;">
       <rect x="0" y="-104.0" width="34" height="104.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.54s;">
-    <text x="272.8" y="175.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">52</text>
+  <g class="anim-fade" style="animation-delay:1.50s;">
+    <text x="210.2" y="175.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">52</text>
   </g>
-  <text x="272.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Mar</text>
-  <g transform="translate(318.2, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.35s;animation-duration:0.58s;">
+  <text x="210.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Mar</text>
+  <g transform="translate(255.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.30s;animation-duration:0.58s;">
       <rect x="0" y="-40.0" width="34" height="40.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.59s;">
-    <text x="335.2" y="239.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">20</text>
+  <g class="anim-fade" style="animation-delay:1.54s;">
+    <text x="272.8" y="239.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">20</text>
   </g>
-  <text x="335.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Apr</text>
-  <g transform="translate(380.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.40s;animation-duration:0.58s;">
+  <text x="272.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Apr</text>
+  <g transform="translate(318.2, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.35s;animation-duration:0.58s;">
       <rect x="0" y="-44.0" width="34" height="44.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.64s;">
-    <text x="397.8" y="235.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">22</text>
+  <g class="anim-fade" style="animation-delay:1.59s;">
+    <text x="335.2" y="235.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">22</text>
   </g>
-  <text x="397.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">May</text>
-  <g transform="translate(443.2, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.44s;animation-duration:0.58s;">
+  <text x="335.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">May</text>
+  <g transform="translate(380.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.40s;animation-duration:0.58s;">
       <rect x="0" y="-84.0" width="34" height="84.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.68s;">
-    <text x="460.2" y="195.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">42</text>
+  <g class="anim-fade" style="animation-delay:1.64s;">
+    <text x="397.8" y="195.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">42</text>
   </g>
-  <text x="460.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jun</text>
-  <g transform="translate(505.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.48s;animation-duration:0.58s;">
+  <text x="397.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jun</text>
+  <g transform="translate(443.2, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.44s;animation-duration:0.58s;">
       <rect x="0" y="-30.0" width="34" height="30.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.72s;">
-    <text x="522.8" y="249.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">15</text>
+  <g class="anim-fade" style="animation-delay:1.68s;">
+    <text x="460.2" y="249.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">15</text>
   </g>
-  <text x="522.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jul</text>
-  <g transform="translate(568.2, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.53s;animation-duration:0.58s;">
+  <text x="460.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Jul</text>
+  <g transform="translate(505.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.48s;animation-duration:0.58s;">
       <rect x="0" y="-114.0" width="34" height="114.0" rx="6" fill="url(#bar-peak)"/>
       <rect class="motion-only" x="0" y="-114.0" width="34" height="4" rx="2" fill="#FAF7FF" opacity="0.65">
-        <animate attributeName="opacity" values="0.25;0.85;0.25" dur="2.2s" begin="2.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0.85;0.25" dur="2.2s" begin="2.04s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.77s;">
-    <text x="585.2" y="165.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#FF64DA">57</text>
+  <g class="anim-fade" style="animation-delay:1.72s;">
+    <text x="522.8" y="165.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#FF64DA">57</text>
   </g>
-  <text x="585.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#FAF7FF">Aug</text>
-  <g transform="translate(630.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.57s;animation-duration:0.58s;">
+  <text x="522.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#FAF7FF">Aug</text>
+  <g transform="translate(568.2, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.53s;animation-duration:0.58s;">
       <rect x="0" y="-16.0" width="34" height="16.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.81s;">
-    <text x="647.8" y="263.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">8</text>
+  <g class="anim-fade" style="animation-delay:1.77s;">
+    <text x="585.2" y="263.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">8</text>
   </g>
-  <text x="647.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Sep</text>
-  <g transform="translate(693.2, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.62s;animation-duration:0.58s;">
+  <text x="585.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Sep</text>
+  <g transform="translate(630.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.57s;animation-duration:0.58s;">
       <rect x="0" y="-4.0" width="34" height="4.0" rx="6" fill="#34224F"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.86s;">
-    <text x="710.2" y="275.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#8F7CA9">0</text>
+  <g class="anim-fade" style="animation-delay:1.81s;">
+    <text x="647.8" y="275.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#8F7CA9">0</text>
   </g>
-  <text x="710.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Oct</text>
-  <g transform="translate(755.8, 286.0)">
-    <g class="anim-grow-y" style="animation-delay:1.67s;animation-duration:0.58s;">
+  <text x="647.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Oct</text>
+  <g transform="translate(693.2, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.62s;animation-duration:0.58s;">
       <rect x="0" y="-48.0" width="34" height="48.0" rx="6" fill="url(#bar-normal)"/>
     </g>
   </g>
-  <g class="anim-fade" style="animation-delay:1.91s;">
-    <text x="772.8" y="231.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">24</text>
+  <g class="anim-fade" style="animation-delay:1.86s;">
+    <text x="710.2" y="231.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#C9BBE3">24</text>
   </g>
-  <text x="772.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Nov</text>
+  <text x="710.2" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Nov</text>
+  <g transform="translate(755.8, 286.0)">
+    <g class="anim-grow-y" style="animation-delay:1.67s;animation-duration:0.58s;">
+      <rect x="0" y="-4.0" width="34" height="4.0" rx="6" fill="#34224F"/>
+    </g>
+  </g>
+  <g class="anim-fade" style="animation-delay:1.91s;">
+    <text x="772.8" y="275.0" text-anchor="middle" class="f-mono" font-size="10.2" fill="#8F7CA9">0</text>
+  </g>
+  <text x="772.8" y="304.0" text-anchor="middle" class="f-mono" font-size="10.5" fill="#8F7CA9">Dec</text>
 </svg>
