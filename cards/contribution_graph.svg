@@ -742,11 +742,12 @@
       <rect class="reduced-motion-only" x="0" y="14.5" width="11.4" height="11.4" rx="2.6" fill="#FF64DA"/>
       <rect x="0" y="29.0" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
       <rect x="0" y="43.5" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
+      <rect x="0" y="58.0" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
     </g>
   </g>
 
   <g class="anim-fade" style="animation-delay:2.70s;">
-    <text x="46" y="206" class="f-mono" font-size="9.6" fill="#8F7CA9">Nov 30, 2025 – Dec 2, 2026</text>
+    <text x="46" y="206" class="f-mono" font-size="9.6" fill="#8F7CA9">Nov 30, 2025 – Dec 3, 2026</text>
     <text x="810" y="206" text-anchor="end" class="f-mono" font-size="9.6" fill="#8F7CA9">Updated daily via GitHub Actions</text>
   </g>
 </svg>
