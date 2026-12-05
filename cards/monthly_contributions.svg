@@ -145,7 +145,7 @@
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#FF64DA"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">LONGEST STREAK</text>
       <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">7 days</text>
-      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">Current: 1d · Jun 26–Jul 2</text>
+      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">Current: 0d · Jun 26–Jul 2</text>
     </g>
   </g>
   <g transform="translate(231, 74)">
@@ -153,7 +153,7 @@
       <rect x="0" y="0" width="183" height="64" rx="12" fill="#2A1B42" stroke="#422D66" stroke-width="1"/>
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#A960FF"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">ACTIVE DAYS</text>
-      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">73 / 370</text>
+      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">73 / 371</text>
       <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.7% · 4.3/active day</text>
     </g>
   </g>
