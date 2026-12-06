@@ -136,7 +136,7 @@
     <text x="36" y="32" class="f-mono" font-size="10" letter-spacing="1.1" fill="#A960FF">ACTIVITY OVERVIEW · LAST 12 MONTHS</text>
     <text x="36" y="56" class="f-display" font-size="21.5" fill="#FAF7FF">Contributions per Month</text>
     <rect x="698" y="28" width="106" height="28" rx="14" fill="#31204C" stroke="#FF64DA" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="751" y="46" text-anchor="middle" class="f-mono" font-size="11.5" fill="#FF64DA">315 total</text>
+    <text x="751" y="46" text-anchor="middle" class="f-mono" font-size="11.5" fill="#FF64DA">313 total</text>
   </g>
 
   <g transform="translate(36, 74)">
@@ -153,8 +153,8 @@
       <rect x="0" y="0" width="183" height="64" rx="12" fill="#2A1B42" stroke="#422D66" stroke-width="1"/>
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#A960FF"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">ACTIVE DAYS</text>
-      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">73 / 371</text>
-      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.7% · 4.3/active day</text>
+      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">71 / 365</text>
+      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.5% · 4.4/active day</text>
     </g>
   </g>
   <g transform="translate(426, 74)">
