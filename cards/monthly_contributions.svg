@@ -153,8 +153,8 @@
       <rect x="0" y="0" width="183" height="64" rx="12" fill="#2A1B42" stroke="#422D66" stroke-width="1"/>
       <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#A960FF"/>
       <text x="21" y="21" class="f-mono" font-size="9.3" letter-spacing="0.8" fill="#8F7CA9">ACTIVE DAYS</text>
-      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">71 / 365</text>
-      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.5% · 4.4/active day</text>
+      <text x="12" y="42" class="f-display" font-size="18" fill="#FAF7FF">71 / 366</text>
+      <text x="12" y="56" class="f-body" font-size="10.2" fill="#C9BBE3">19.4% · 4.4/active day</text>
     </g>
   </g>
   <g transform="translate(426, 74)">
