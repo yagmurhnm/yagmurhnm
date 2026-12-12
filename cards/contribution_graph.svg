@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" role="img" aria-label="GitHub Contribution Graph — 313 contributions in the last year">
-  <title>GitHub Contribution Graph — 313 contributions in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" role="img" aria-label="GitHub Contribution Graph — 315 contributions in the last year">
+  <title>GitHub Contribution Graph — 315 contributions in the last year</title>
   <defs>
     <linearGradient id="graph-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#24163A"/>
@@ -120,7 +120,7 @@
 
   <g class="anim-up" style="animation-delay:2.35s;">
     <text x="36" y="31" class="f-mono" font-size="10" letter-spacing="1.1" fill="#A960FF">CONTRIBUTION CALENDAR · BRAND PALETTE</text>
-    <text x="36" y="54" class="f-display" font-size="20" fill="#FAF7FF">313 contributions in the last year</text>
+    <text x="36" y="54" class="f-display" font-size="20" fill="#FAF7FF">315 contributions in the last year</text>
     <text x="676" y="44" text-anchor="end" class="f-mono" font-size="9.5" fill="#8F7CA9">Less</text>
     <rect x="684" y="35" width="11" height="11" rx="2.5" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
     <rect x="699" y="35" width="11" height="11" rx="2.5" fill="#4E2B7E"/>
@@ -744,11 +744,12 @@
       <rect x="0" y="43.5" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
       <rect x="0" y="58.0" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
       <rect x="0" y="72.5" width="11.4" height="11.4" rx="2.6" fill="#291B40" stroke="#382557" stroke-width="0.6"/>
+      <rect x="0" y="87.0" width="11.4" height="11.4" rx="2.6" fill="#4E2B7E"/>
     </g>
   </g>
 
   <g class="anim-fade" style="animation-delay:2.70s;">
-    <text x="46" y="206" class="f-mono" font-size="9.6" fill="#8F7CA9">Dec 7, 2025 – Dec 11, 2026</text>
+    <text x="46" y="206" class="f-mono" font-size="9.6" fill="#8F7CA9">Dec 7, 2025 – Dec 12, 2026</text>
     <text x="810" y="206" text-anchor="end" class="f-mono" font-size="9.6" fill="#8F7CA9">Updated daily via GitHub Actions</text>
   </g>
 </svg>
