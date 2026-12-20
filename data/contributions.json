@@ -1,10 +1,10 @@
 {
   "username": "yagmurhnm",
   "source": "graphql",
-  "updated_at": "2026-12-19T11:29:53Z",
+  "updated_at": "2026-12-20T11:39:03Z",
   "date_range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
   "total_contributions": 327,
   "stats": {
@@ -15,7 +15,7 @@
       "2026-07-02"
     ],
     "active_days": 74,
-    "total_days": 371,
+    "total_days": 365,
     "busiest_day": {
       "date": "2026-02-26",
       "count": 17
@@ -97,50 +97,6 @@
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-19",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -2427,6 +2383,14 @@
         "count": 0,
         "level": 0,
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
       }
     ]
   ]
